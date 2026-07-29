@@ -37,7 +37,7 @@
         }
       },
       "post": {
-        "description": "",
+        "description": "Creates a new movie. Requires GitHub OAuth login (returns 401 if not authenticated).",
         "parameters": [
           {
             "name": "body",
@@ -76,6 +76,9 @@
         "responses": {
           "201": {
             "description": "Created"
+          },
+          "401": {
+            "description": "Unauthorized"
           },
           "422": {
             "description": "Unprocessable Entity"
@@ -116,7 +119,7 @@
         }
       },
       "put": {
-        "description": "",
+        "description": "Updates a movie. Requires GitHub OAuth login (returns 401 if not authenticated).",
         "parameters": [
           {
             "name": "id",
@@ -162,6 +165,9 @@
           "200": {
             "description": "OK"
           },
+          "401": {
+            "description": "Unauthorized"
+          },
           "404": {
             "description": "Not Found"
           },
@@ -174,7 +180,7 @@
         }
       },
       "delete": {
-        "description": "",
+        "description": "Deletes a movie. Requires GitHub OAuth login (returns 401 if not authenticated).",
         "parameters": [
           {
             "name": "id",
@@ -186,6 +192,9 @@
         "responses": {
           "200": {
             "description": "OK"
+          },
+          "401": {
+            "description": "Unauthorized"
           },
           "404": {
             "description": "Not Found"
@@ -215,7 +224,7 @@
         }
       },
       "post": {
-        "description": "",
+        "description": "Creates a new review. Requires GitHub OAuth login (returns 401 if not authenticated).",
         "parameters": [
           {
             "name": "body",
@@ -245,6 +254,9 @@
         "responses": {
           "201": {
             "description": "Created"
+          },
+          "401": {
+            "description": "Unauthorized"
           },
           "422": {
             "description": "Unprocessable Entity"
@@ -285,7 +297,7 @@
         }
       },
       "put": {
-        "description": "",
+        "description": "Updates a review. Requires GitHub OAuth login (returns 401 if not authenticated).",
         "parameters": [
           {
             "name": "id",
@@ -322,6 +334,9 @@
           "200": {
             "description": "OK"
           },
+          "401": {
+            "description": "Unauthorized"
+          },
           "404": {
             "description": "Not Found"
           },
@@ -334,7 +349,7 @@
         }
       },
       "delete": {
-        "description": "",
+        "description": "Deletes a review. Requires GitHub OAuth login (returns 401 if not authenticated).",
         "parameters": [
           {
             "name": "id",
@@ -346,6 +361,9 @@
         "responses": {
           "200": {
             "description": "OK"
+          },
+          "401": {
+            "description": "Unauthorized"
           },
           "404": {
             "description": "Not Found"
