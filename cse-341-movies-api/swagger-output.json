@@ -78,7 +78,7 @@
             "description": "Created"
           },
           "401": {
-            "description": "Unauthorized"
+            "description": "Unauthorized - login required"
           },
           "422": {
             "description": "Unprocessable Entity"
@@ -166,7 +166,7 @@
             "description": "OK"
           },
           "401": {
-            "description": "Unauthorized"
+            "description": "Unauthorized - login required"
           },
           "404": {
             "description": "Not Found"
@@ -194,7 +194,7 @@
             "description": "OK"
           },
           "401": {
-            "description": "Unauthorized"
+            "description": "Unauthorized - login required"
           },
           "404": {
             "description": "Not Found"
@@ -256,7 +256,7 @@
             "description": "Created"
           },
           "401": {
-            "description": "Unauthorized"
+            "description": "Unauthorized - login required"
           },
           "422": {
             "description": "Unprocessable Entity"
@@ -335,7 +335,7 @@
             "description": "OK"
           },
           "401": {
-            "description": "Unauthorized"
+            "description": "Unauthorized - login required"
           },
           "404": {
             "description": "Not Found"
@@ -363,7 +363,7 @@
             "description": "OK"
           },
           "401": {
-            "description": "Unauthorized"
+            "description": "Unauthorized - login required"
           },
           "404": {
             "description": "Not Found"
